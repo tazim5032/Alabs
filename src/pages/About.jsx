@@ -206,7 +206,7 @@ const About = () => {
                     iOS & Android
                   </p>
                 </div>
-                <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-lg -mt-4">
+                <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-lg mt-4">
                   <div className="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-lg flex items-center justify-center mb-3">
                     <svg
                       className="w-6 h-6 text-green-600 dark:text-green-400"

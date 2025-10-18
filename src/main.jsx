@@ -5,27 +5,52 @@ import Root from "./Root";
 import Home from "./pages/Home";
 import ErrorPage from "./pages/ErrorPage";
 import About from "./pages/About";
+import Services from "./pages/Services";
+import Contact from "./pages/Contact";
+import Career from "./pages/Career";
+import Portfolio from "./pages/Portfolio";
+import Tools from "./pages/Tools";
+import AiChatBot from "./pages/AIChatBot";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <Root />,
-    errorElement: <ErrorPage/>,
+    errorElement: <ErrorPage />,
     children: [
       {
-        path:'/',
-        element: <Home/>
+        path: "/",
+        element: <Home />,
       },
       {
-        path: '/about',
-        element: <About/>
+        path: "/about",
+        element: <About />,
       },
       {
-        path: '/services',
-        element: <About/>
-      }
-
-    ]
+        path: "/services",
+        element: <Services />,
+      },
+      {
+        path: "/contact",
+        element: <Contact />,
+      },
+      {
+        path: "/career",
+        element: <Career />,
+      },
+      {
+        path: "/portfolio",
+        element: <Portfolio />,
+      },
+      {
+        path: "/tools",
+        element: <Tools />,
+      },
+      // {
+      //   path: "/chat-bot",
+      //   element: <AiChatBot/>
+      // },
+    ],
   },
 ]);
 
